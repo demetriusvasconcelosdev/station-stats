@@ -1,0 +1,3 @@
+Manaus;33.0
+Zürich;-1.2
+Manaus;27.0
