@@ -15,3 +15,11 @@ The domain handles fixed-point statistics. The parser decodes text. The applicat
 ## Verification
 
 Run `go test -race ./...` and `go vet ./...`. Tests check rounding, invalid data and equality across worker counts. They use small fixtures and do not measure throughput on a billion rows.
+
+<!-- fluxo -->
+## Exemplo de execução
+
+Cada linha associa uma estação a uma leitura. Para Manaus, 33,0 e 27,0 produzem mínima de 27,0, média de 30,0 e máxima de 33,0. A saída mantém as estações em ordem alfabética.
+
+![Amostra de entrada e estatísticas por estação](docs/fluxo/1.png)
+<!-- /fluxo -->
